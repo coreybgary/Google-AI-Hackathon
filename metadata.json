@@ -1,0 +1,6 @@
+{
+  "name": "NorthPeak Meridian Autopilot",
+  "description": "Deterministic QA gate, Meridian MMM saturation explorer, and budget simulator with Gemini executive readout and analyst sign-off for Spark Foundry and NorthPeak Outdoor Co.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
